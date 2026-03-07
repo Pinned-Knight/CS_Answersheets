@@ -1,0 +1,40 @@
+Donut Inference on image.png
+============================================================
+Image: c:\Users\Tanay\Desktop\CS_Answersheets\image.png
+Image size: (538, 615)
+Model: naver-clova-ix/donut-base-finetuned-cord-v2
+Inference time: 31.0s
+
+Raw token sequence:
+<s_cord-v2><s_menu><s_nm> What is the pre-condition for the following code snippet?2M</s_nm><s_unitprice> 0)<unk></s_unitprice><s_cnt> 1</s_cnt><s_price> */</s_price><s_sub><s_nm> result -x;</s_nm></s_sub><sep/><s_nm> else {</s_nm></s_sub><sep/><s_nm> result *;</s_nm></s_sub><sep/><s_nm> 1/* Post: result */</s_nm></s_sub><sep/><s_nm> What is the pre-condition of the following code snippet? 2M</s_nm><s_unitprice> 0)<unk></s_unitprice><s_cnt> 1</s_cnt><s_price> */</s_price></s_sub><sep/><s_nm> for (1 * 0;<unk>く n-1; 1++)</s_unitprice><s_cnt> 1</s_cnt><s_price> */</s_price><s_sub><s_nm> for (j * 0;<unk>く=1;</s_nm><s_unitprice> f +++)</s_unitprice><s_cnt> [ ]鑽石] * 0,<s_cnt> [ ]</s_cnt><sep/><s_nm> for (t * 0, k < p-]; k++)</s_nm></s_sub><sep/><s_nm> [t] [j] - Cli] [j] + A[i] [k] [k] [ ] * B[*] [j],</s_nm></s_sub><sep/><s_nm> Post: C * B * B * 6 You are provided with the following state transition diagram (K):</s_nm><s_unitprice> The properties in the brackete are operates that hold true for various states. Answer she following :+2+2+2+2+2+2+2+2+2+2M</s_nm><s_unitprice> arong是一個<s_cnt> 1M熟<sep/><s_nm> Using TlL, express that *Frome the Initial state, along all paths, whenever</s_nm><s_unitprice> a. using a. using Tl. elegance usually benefit a]ong affordable affordable affordable affordable affordablely often thereafter" facade 2 block aholds, eventually will holds, and civil holds infinitely often thereafter" visake n Ukraine n Ukraine n Using CTL, express that *Frome the initial state, there exists a path where</s_nm><s_unitprice> ahoids infinitely often, but neverholds: needs."就是 없다. Determine whether the LIT, property from question Gholds in K</s_nm><s_cnt> C.成功 from install stalte s.o. Provide a brief justification.</s_nm><s_cnt> starting whether the Cll, property from question 6 holds in K</s_nm><s_unitprice> 6 holds in K</s_nm><s_unitprice> starting from arite ntal state 5.0. Provide a brief justification.</s_nm><s_cnt> d. Determine Strand snifesthetical 자연tin 중에 6 holds in K</s_nm></s_sub><sep/> 최근ling하는데.</s_nm><s_cnt> 2</s_cnt><s_price> 6밀리미터 starting from the initial state 5.0. Provide a briefjustification.उदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदा</s>
+
+Cleaned sequence:
+<s_cord-v2><s_menu><s_nm> What is the pre-condition for the following code snippet?2M</s_nm><s_unitprice> 0)<unk></s_unitprice><s_cnt> 1</s_cnt><s_price> */</s_price><s_sub><s_nm> result -x;</s_nm></s_sub><sep/><s_nm> else {</s_nm></s_sub><sep/><s_nm> result *;</s_nm></s_sub><sep/><s_nm> 1/* Post: result */</s_nm></s_sub><sep/><s_nm> What is the pre-condition of the following code snippet? 2M</s_nm><s_unitprice> 0)<unk></s_unitprice><s_cnt> 1</s_cnt><s_price> */</s_price></s_sub><sep/><s_nm> for (1 * 0;<unk>く n-1; 1++)</s_unitprice><s_cnt> 1</s_cnt><s_price> */</s_price><s_sub><s_nm> for (j * 0;<unk>く=1;</s_nm><s_unitprice> f +++)</s_unitprice><s_cnt> [ ]鑽石] * 0,<s_cnt> [ ]</s_cnt><sep/><s_nm> for (t * 0, k < p-]; k++)</s_nm></s_sub><sep/><s_nm> [t] [j] - Cli] [j] + A[i] [k] [k] [ ] * B[*] [j],</s_nm></s_sub><sep/><s_nm> Post: C * B * B * 6 You are provided with the following state transition diagram (K):</s_nm><s_unitprice> The properties in the brackete are operates that hold true for various states. Answer she following :+2+2+2+2+2+2+2+2+2+2M</s_nm><s_unitprice> arong是一個<s_cnt> 1M熟<sep/><s_nm> Using TlL, express that *Frome the Initial state, along all paths, whenever</s_nm><s_unitprice> a. using a. using Tl. elegance usually benefit a]ong affordable affordable affordable affordable affordablely often thereafter" facade 2 block aholds, eventually will holds, and civil holds infinitely often thereafter" visake n Ukraine n Ukraine n Using CTL, express that *Frome the initial state, there exists a path where</s_nm><s_unitprice> ahoids infinitely often, but neverholds: needs."就是 없다. Determine whether the LIT, property from question Gholds in K</s_nm><s_cnt> C.成功 from install stalte s.o. Provide a brief justification.</s_nm><s_cnt> starting whether the Cll, property from question 6 holds in K</s_nm><s_unitprice> 6 holds in K</s_nm><s_unitprice> starting from arite ntal state 5.0. Provide a brief justification.</s_nm><s_cnt> d. Determine Strand snifesthetical 자연tin 중에 6 holds in K</s_nm></s_sub><sep/> 최근ling하는데.</s_nm><s_cnt> 2</s_cnt><s_price> 6밀리미터 starting from the initial state 5.0. Provide a briefjustification.उदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदाउदा
+
+Parsed JSON:
+[
+  {
+    "nm": "What is the pre-condition for the following code snippet?2M",
+    "unitprice": "0)<unk>",
+    "cnt": "1",
+    "price": "*/",
+    "sub": {
+      "nm": "result -x;"
+    }
+  },
+  {
+    "nm": {
+      "cnt": "1",
+      "price": "*/"
+    },
+    "unitprice": "f +++)",
+    "cnt": "[ ]鑽石] * 0,<s_cnt> [ ]",
+    "price": "*/"
+  },
+  {
+    "nm": "Post: C * B * B * 6 You are provided with the following state transition diagram (K):",
+    "cnt": {
+      "nm": "Using TlL, express that *Frome the Initial state, along all paths, whenever"
+    }
+  }
+]

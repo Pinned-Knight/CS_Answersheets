@@ -1,0 +1,8 @@
+21. Automated Grading of Handwritten CS Courses’ Answer Scripts
+Problem Statement: CS answer scripts often mix natural language with pseudocode, math, diagrams (e.g., OS scheduling Gantt charts), and code fragments. Manual grading is slow and inconsistent, and generic OCR struggles with this mixed structure. This project builds an end-to-end pipeline that (i) digitizes handwritten CS answers, (ii) extracts structured content (text + code-like spans + key diagrams), and (iii) assigns rubric-aligned scores with evidence (highlighted regions supporting marks). The research angle is robust “document understanding + structured scoring” under noisy handwriting, not just OCR.
+Key Papers:
+Minghao Li, Xiang Zhang, Jianfeng Gao, “Donut: Document Understanding Transformer without OCR,” ECCV, 2022. https://arxiv.org/abs/2111.15664
+Fangyun Wei et al., “LayoutLMv3: Pre-training for Document AI with Unified Text and Image Masking,” ACM Multimedia, 2022. https://arxiv.org/abs/2204.08387
+Anurag Joshi et al., “Pix2Struct: Screenshot Parsing as Pretraining for Visual Language Understanding,” ICML, 2023. https://arxiv.org/abs/2210.03347
+Expected Research Outcome:
+A rubric-driven grading prototype that outputs (a) per-question marks, (b) rubric item hits/misses, and (c) evidence overlays on the scanned page. Research contributions could include a small benchmark of CS handwritten answers with rubric labels, a structure-aware scoring model (e.g., separate heads for “definition”, “algorithm steps”, “complexity”, “code”), and robustness experiments across writing styles. Demo: upload scanned answer → extracted structured representation + graded score breakdown + highlighted supporting regions

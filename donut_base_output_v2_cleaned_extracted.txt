@@ -1,0 +1,46 @@
+Donut Output Cleanup Report
+================================================================================
+Source file: C:\Users\Tanay\Desktop\CS_Answersheets\donut_base_output_v2.txt
+
+Summary:
+{
+  "questions_found": [
+    "Q4",
+    "Q5",
+    "Q6"
+  ],
+  "coverage": {
+    "Q4": true,
+    "Q5": true,
+    "Q6": true
+  },
+  "char_counts": {
+    "Q4": 148,
+    "Q5": 195,
+    "Q6": 819
+  },
+  "q6_signals": {
+    "mentions_ltl": true,
+    "mentions_ctl": true,
+    "mentions_state_diagram": true,
+    "mentions_subparts": true
+  }
+}
+
+Normalized full text:
+4. What is the pre-condition for the following code snippet? 2M / * i f (x x D) { r e=sul t = - ; ; } el se [ reesualt h : ? ] + Po st: resul b _? # 5. what is thp are condiction of 'he'following code sinipper! 2.9 4 P E c fo n_0, 6 < >n 1: j+++ ){ 0} 3 m-1 $ J (+4)( C [11][j] ... O); For k (= `b|c> p=1 ^ K )(f X !i]] jj +1 A [1] 4}}* B 3 5 2 6. You ane provided with "Ite" following state transition diagram ((K): The properties in tha bracket Are tho properties that hold true far various States Anwer he followinq:24+242+3 12m using LTL express hat From initial state along all pathshS whenever ahold$ eventually l w willhold and civil held infinitely often thereafter Using CTL express chat From 11/11/21/13/10/20 10:59:00~10:50 ~6h where holder infinitely oiten but d never holds". Determino whether rhe LTL property from question Ga holds it S tartungfromnnitialstate so Provide brief justification Determine Whether sheCFL property frOmquesuon 66 holds In M starting frorntle initial State SO Provide @ brief JustificaticN... Explainwhether meLTLProporty form duesfior ba can beexpressed IN LTL AND WHETHER THE TTLCTCpropertY promotion 60 ban le expressed
+
+--------------------------------------------------------------------------------
+Q4 block
+--------------------------------------------------------------------------------
+4. What is the pre-condition for the following code snippet? 2M / * i f (x x D) { r e=sul t = - ; ; } el se [ reesualt h : ? ] + Po st: resul b _? #
+
+--------------------------------------------------------------------------------
+Q5 block
+--------------------------------------------------------------------------------
+5. what is thp are condiction of 'he'following code sinipper! 2.9 4 P E c fo n_0, 6 < >n 1: j+++ ){ 0} 3 m-1 $ J (+4)( C [11][j] ... O); For k (= `b|c> p=1 ^ K )(f X !i]] jj +1 A [1] 4}}* B 3 5 2
+
+--------------------------------------------------------------------------------
+Q6 block
+--------------------------------------------------------------------------------
+6. You ane provided with "Ite" following state transition diagram ((K): The properties in tha bracket Are tho properties that hold true far various States Anwer he followinq:24+242+3 12m using LTL express hat From initial state along all pathshS whenever ahold$ eventually l w willhold and civil held infinitely often thereafter Using CTL express chat From 11/11/21/13/10/20 10:59:00~10:50 ~6h where holder infinitely oiten but d never holds". Determino whether rhe LTL property from question Ga holds it S tartungfromnnitialstate so Provide brief justification Determine Whether sheCFL property frOmquesuon 66 holds In M starting frorntle initial State SO Provide @ brief JustificaticN... Explainwhether meLTLProporty form duesfior ba can beexpressed IN LTL AND WHETHER THE TTLCTCpropertY promotion 60 ban le expressed
